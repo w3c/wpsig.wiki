@@ -2,7 +2,7 @@ Through discussion at its first [face-to-face meeting in September 2019](https:/
 
 In December 2020 WPSIG held a joint call with the W3C Privacy Interest Group about how anticipated changes in browser behaviors would likely affect EMV® 3-D Secure implementations. Since that call, the chairs of the two groups have been distilling the key elements of the discussion and creating a plan for the next call, likely in March.
 
-Under the interoperability banner, the WPSIG organized a in introductory call with the Open ID Foundation (OIDF) as part of creating some educational materials about how technologies from EMVCo, W3C, FIDO, and OIDF relate and can be used together to create seamless, secure payments.
+Under the interoperability banner, the WPSIG organized an introductory call with the Open ID Foundation (OIDF) as part of creating some educational materials about how technologies from EMVCo, W3C, FIDO, and OIDF relate and can be used together to create seamless, secure payments.
 
 The WPSIG plans to meet in Dublin, Ireland on 1 April 2020 to continue discussions about payments, privacy, and browsers; to create a plan for a public version of "how technologies relate"; and to share other updates.
 
