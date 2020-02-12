@@ -6,4 +6,4 @@ Under the interoperability banner, the WPSIG organized a in introductory call wi
 
 The WPSIG plans to meet in Dublin, Ireland on 1 April 2020 to continue discussions about payments, privacy, and browsers; to create a plan for a public version of "how technologies relate"; and to share other updates.
 
-The co-Chairs encourage FIDO and W3C Members to join the meeting, which takes place in parallel with a [4-day meeting of the Web Payments Working Group](https://www.w3.org/blog/wpwg/2020/01/23/web-payments-working-group-meeting-in-dublin-at-airbnb/). Please contact us for more information.
+The co-Chairs encourage FIDO and W3C Members to join the meeting, which takes place in parallel with a [4-day meeting of the Web Payments Working Group](https://www.w3.org/blog/wpwg/2020/01/23/web-payments-working-group-meeting-in-dublin-at-airbnb/). Please contact us for more information: &lt;ij@w3.org&gt;
