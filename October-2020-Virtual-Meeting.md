@@ -12,7 +12,7 @@ EMVCo presented an EMV® 3DS roadmap. We anticipate that the WPSIG may be invite
 
 # FIDO and EMVCo Updates
 
-EMVCo presented an update on EMV® Secure Remote Commerce. 
+EMVCo presented an update on [EMV® Secure Remote Commerce](https://www.emvco.com/emv-technologies/src/). 
 
 FIDO introduced the agenda of their upcoming [Authenticate conference](https://authenticatecon.com/).  EMVCo, FIDO, and W3C are organizing a session at the conference to discuss the WPSIG's work on "How EMVCo, FIDO, and W3C Technologies Relate."
 
