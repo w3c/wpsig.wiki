@@ -2,7 +2,7 @@ This is a public summary of the 4-hour virtual meeting of the [Web Payment Secur
 
 # EMV® 3-D Secure (3DS)
 
-The group covered three topics.
+The group covered three topics related to [EMV® 3-D Secure (3DS)](https://www.emvco.com/emv-technologies/3d-secure/).
 
 EMVCo and FIDO presented recent work about how FIDO authentication data may be structured as input to an EMV® 3DS authentication request for risk assessment. This topic is particularly interesting in light of other discussions within the WPSIG about how browsers are evolving to reduce fingerprinting capabilities.
 
