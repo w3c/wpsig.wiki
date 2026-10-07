@@ -1,3 +1,5 @@
+Status: This is a draft agenda. Although it is fairly stable, it may still change.
+
 ## 26 October
 
 ### Welcome
