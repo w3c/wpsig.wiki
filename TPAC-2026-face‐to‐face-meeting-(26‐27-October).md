@@ -1,0 +1,66 @@
+## 26 October
+
+### Welcome
+
+* 09:00-09:10: Welcome, participation policies, meeting goals
+* 09:10-10:00: Five-year vision for payments (Jonathan Grossar)
+** A holistic view of payments use cases
+** Discussion about where FIDO, EMVCo, and W3C expect to focus.
+** Discussion about key areas for collaboration
+** How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
+
+### Payments
+
+* 10:00-10:30: EMV 3DS version 2.4 update (confirmed, finalizing lead)
+* 10:30-11:00: Break
+* 11:00-11:30: Measuring payments on the Web (Chrome Team)
+
+### Wallets
+
+* 11:30-12:00: Digital payments credential collaboration update from EMVCo and FIDO
+* 12:00-12:30: WeBuild large scale pilot update (not yet confirmed)
+* 12:30-13:45: Lunch
+* 13:45-14:15: Web-based wallets (Tim Cappalli)
+
+### Agentic
+
+* 14:15-15:00: Learnings from the W3C/GS1 AI/Ecommerce Workshop (Sameer Tare, Philippe Le Hégaret)
+* 15:00-15:30: Break
+* 15:30-16:15: Agentic payment updates from the FIDO technical Working Group (Henna Kapur and Jonathan Grossar)
+* 16:15-16:45: EMVCo Agentic Payments Framework (Arman Aygen/EMVCo)
+
+### After day one adjournment
+
+* There will be breakout sessions from 17:00-18:00.
+* The WPSIG Chairs are organizing a dinner for WPSIG participants in the evening.
+
+## 27 October
+
+**Note earlier start time today.**
+
+### Agentic
+
+* 08:30-08:45: Arrive, get settled
+* 08:45-09:30: Embedded checkouts (Daniel Wyckoff and Westin Wrzesinski)
+* 09:30-10:00 Scalable agent observability and assessment in real-time for greater confidence (Jean-Luc di Manno)
+* 10:00-10:30: Break
+* 10:30-11:00: WebMCP (Yoav Weis)
+* 11:00-11:30: W3C Agentic WG plans; see [draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html ) (Philippe Le Hégaret)
+* 11:30-12:15: Discussion of challenges that need to be addressed in agentic commerce and opportunities for collaboration. (Led by Jean-Luc di Manno and maybe a second person)
+* 12:15-13:15: Lunch
+
+### Joint meeting with WebAuthn WG, VCWG, and FedID WG
+
+* 13:15-14:15: DC API
+** Hot topics (FedID Chairs)
+** EMVCo perspectives on credential standards (Arman Aygen)
+** Interoperability challenges (Manu Sporny)
+** Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
+* 14:15-14:45: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
+* 14:45-15:00: FIDO Wallet certification
+* 15:00-15:30: Break / adjournment
+
+### After day two adjournment
+
+* 15:30-16:00: AC meeting (for those invited) or breakout sessions.
+* 16:45-18:30: All community meeting
