@@ -52,10 +52,10 @@
 ### Joint meeting with WebAuthn WG, VCWG, and FedID WG
 
 * 13:15-14:15: DC API
-** Hot topics (FedID Chairs)
-** EMVCo perspectives on credential standards (Arman Aygen)
-** Interoperability challenges (Manu Sporny)
-** Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
+ * Hot topics (FedID Chairs)
+ * EMVCo perspectives on credential standards (Arman Aygen)
+ * Interoperability challenges (Manu Sporny)
+ * Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
 * 14:15-14:45: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
 * 14:45-15:00: FIDO Wallet certification
 * 15:00-15:30: Break / adjournment
