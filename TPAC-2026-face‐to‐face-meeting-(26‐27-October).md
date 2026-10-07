@@ -4,10 +4,10 @@
 
 * 09:00-09:10: Welcome, participation policies, meeting goals
 * 09:10-10:00: Five-year vision for payments (Jonathan Grossar)
-** A holistic view of payments use cases
-** Discussion about where FIDO, EMVCo, and W3C expect to focus.
-** Discussion about key areas for collaboration
-** How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
+ * A holistic view of payments use cases
+ * Discussion about where FIDO, EMVCo, and W3C expect to focus.
+ * Discussion about key areas for collaboration
+ * How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
 
 ### Payments
 
