@@ -42,7 +42,7 @@
 
 * 08:30-08:45: Arrive, get settled
 * 08:45-09:30: Embedded checkouts (Daniel Wyckoff and Westin Wrzesinski)
-* 09:30-10:00 Scalable agent observability and assessment in real-time for greater confidence (Jean-Luc di Manno)
+* 09:30-10:00: Scalable agent observability and assessment in real-time for greater confidence (Jean-Luc di Manno)
 * 10:00-10:30: Break
 * 10:30-11:00: WebMCP (Yoav Weis)
 * 11:00-11:30: W3C Agentic WG plans; see [draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html ) (Philippe Le Hégaret)
