@@ -4,10 +4,10 @@
 
 * 09:00-09:10: Welcome, participation policies, meeting goals
 * 09:10-10:00: Five-year vision for payments (Jonathan Grossar)
- * A holistic view of payments use cases
- * Discussion about where FIDO, EMVCo, and W3C expect to focus.
- * Discussion about key areas for collaboration
- * How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
+  * A holistic view of payments use cases
+  * Discussion about where FIDO, EMVCo, and W3C expect to focus.
+  * Discussion about key areas for collaboration
+  * How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
 
 ### Payments
 
@@ -52,10 +52,10 @@
 ### Joint meeting with WebAuthn WG, VCWG, and FedID WG
 
 * 13:15-14:15: DC API
- * Hot topics (FedID Chairs)
- * EMVCo perspectives on credential standards (Arman Aygen)
- * Interoperability challenges (Manu Sporny)
- * Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
+  * Hot topics (FedID Chairs)
+  * EMVCo perspectives on credential standards (Arman Aygen)
+  * Interoperability challenges (Manu Sporny)
+  * Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
 * 14:15-14:45: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
 * 14:45-15:00: FIDO Wallet certification
 * 15:00-15:30: Break / adjournment
