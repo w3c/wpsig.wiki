@@ -59,7 +59,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
   * Interoperability challenges (Manu Sporny)
   * Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
 * 14:15-14:45: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
-* 14:45-15:00: FIDO Wallet certification
+* 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
 * 15:00-15:30: Break / adjournment
 
 ### After day two adjournment
