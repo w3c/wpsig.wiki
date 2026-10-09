@@ -1,5 +1,22 @@
 Status: This is a draft agenda. Although it is fairly stable, it may still change.
 
+## Participation
+
+### Registration
+
+* [Register for TPAC 2026](https://www.w3.org/register/tpac2026)
+* [Who has registered (requires a Member account)](https://www.w3.org/register/tpac2026/registrants#meeting-464])
+* See also the [WPWG agenda during TPAC](https://github.com/w3c/webpayments/wiki/Agenda%E2%80%90TPAC2026 ) on 29 October
+
+### Policies
+
+* [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
+* [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/ )
+
+## Goals
+
+@@Working on these@@
+
 ## 26 October
 
 ### Welcome
