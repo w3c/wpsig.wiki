@@ -31,7 +31,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 ### Payments
 
-* 10:00-10:30: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
+* 10:00-10:30: Passkeys and payments - uses and lessons learned (Sami Tikkala and Jonathan Grossar)
 * 10:30-11:00: Break
 * 11:00-11:30: Measuring payments on the Web (Chrome Team)
 
