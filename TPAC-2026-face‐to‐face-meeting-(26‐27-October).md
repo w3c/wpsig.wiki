@@ -31,7 +31,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 ### Payments
 
-* 10:00-10:30: EMV 3DS version 2.4 update (confirmed, finalizing lead)
+* 10:00-10:30: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
 * 10:30-11:00: Break
 * 11:00-11:30: Measuring payments on the Web (Chrome Team)
 
@@ -76,7 +76,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
   * EMVCo perspectives on credential standards (Arman Aygen)
   * Interoperability challenges (Manu Sporny)
   * Relationship to [DCHP](https://github.com/openid/dchp ) (Bjorn Hjelm)
-* 14:15-14:45: Passkeys and payments (Sami Tikkala and Jonathan Grossar)
+* 14:15-14:45 EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
 * 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
 * 15:00-15:30: Break / adjournment
 
