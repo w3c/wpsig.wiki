@@ -12,6 +12,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/ )
+* Recall that the WPSIG meeting is a **public meeting** as part of TPAC
 
 ## Goals
 
