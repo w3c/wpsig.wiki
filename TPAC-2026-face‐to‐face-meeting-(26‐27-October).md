@@ -22,7 +22,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 * 11:30-12:00: Digital payments credential collaboration update from EMVCo and FIDO
 * 12:00-12:30: WeBuild large scale pilot update (not yet confirmed)
 * 12:30-13:45: Lunch
-* 13:45-14:15: Web-based wallets (Tim Cappalli)
+* 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli)
 
 ### Agentic
 
