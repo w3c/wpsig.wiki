@@ -16,7 +16,8 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 ## Goals
 
-@@Working on these@@
+* Share organizational updates on a variety of initiatives.
+* Develop a shared understanding of the trajectory of technologies for identity and payments use cases, and the interoperability and regulatory challenges that may lead to different solutions for different use cases.
 
 ## 26 October
 
