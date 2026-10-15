@@ -75,12 +75,13 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 ### Joint meeting with WebAuthn WG, VCWG, and FedID WG
 
-* 13:15-14:15: DC API
+* 13:15-14:00: DC API
   * Hot topics (FedID Chairs)
   * EMVCo perspectives on credential standards (Arman Aygen)
   * Interoperability challenges (Manu Sporny)
   * Relationship to [DCHP](https://github.com/openid/dchp ) and digital payment credentials (Bjorn Hjelm)
-* 14:15-14:45 EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
+* 14:00-14:15: Verifier ID and its impact across the Credential Management API (Tim Cappalli)
+* 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
 * 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
 * 15:00-15:30: Break / adjournment
 
