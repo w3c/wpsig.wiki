@@ -23,7 +23,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 
 ### Welcome
 
-* 09:00-09:10: Welcome, participation policies, meeting goals
+* 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner
 * 09:10-10:00: Five-year vision for payments (Jonathan Grossar)
   * A holistic view of payments use cases
   * Discussion about where FIDO, EMVCo, and W3C expect to focus.
@@ -34,7 +34,8 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 ### Payments
 
 * 10:00-10:30: Passkeys and payments - uses and lessons learned (Sami Tikkala and Jonathan Grossar)
-* 10:30-11:00: Break
+* 10:30-11:00: Break.
+  * Ian to confirm numbers for dinner with restaurant.
 * 11:00-11:30: Measuring payments on the Web (Chrome Team)
 
 ### Wallets
