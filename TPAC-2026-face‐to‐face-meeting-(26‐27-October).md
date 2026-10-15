@@ -56,7 +56,7 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 ### After day one adjournment
 
 * There will be breakout sessions from 17:00-18:00.
-* The WPSIG Chairs are organizing a dinner for WPSIG participants in the evening.
+* The WPSIG Chairs are organizing a dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/) at 7:00pm
 
 ## 27 October
 
