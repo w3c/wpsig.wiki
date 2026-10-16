@@ -41,9 +41,8 @@ Status: This is a draft agenda. Although it is fairly stable, it may still chang
 ### Wallets
 
 * 11:30-12:00: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
-* 12:00-12:30: WeBuild large scale pilot update (Bhavini Sharma)
-* 12:30-13:30: Lunch
-* 13:30-13:45: Get organized, continue priority discussion
+* 12:00-12:30: Open discussion
+* 12:30-13:45: Lunch
 * 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli)
 
 ### Agentic
