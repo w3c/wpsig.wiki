@@ -1,5 +1,3 @@
-Status: This is a draft agenda. Although it is fairly stable, it may still change.
-
 ## Participation
 
 ### Registration
