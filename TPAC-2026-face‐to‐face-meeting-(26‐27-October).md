@@ -45,7 +45,7 @@
 
 ### Agentic
 
-* 14:15-15:00: Learnings from the W3C/GS1 AI/Ecommerce Workshop (Sameer Tare, Philippe Le Hégaret)
+* 14:15-15:00: Learnings from the W3C/GS1 AI/Ecommerce Workshop (Sameer Tare, Philippe Le Hégaret ([slides](https://docs.google.com/presentation/d/15OqpEhIinW0QycyNDB4STQ2DcbcjMtoElfMl5E0EcDo/edit?slide=id.p1#slide=id.p1)))
 * 15:00-15:30: Break
 * 15:30-16:15: Agentic payment updates from the FIDO technical Working Group (Henna Kapur and Jonathan Grossar)
 * 16:15-16:45: EMVCo Agentic Payments Framework (Arman Aygen/EMVCo)
