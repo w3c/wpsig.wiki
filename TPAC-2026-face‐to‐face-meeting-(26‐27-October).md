@@ -28,7 +28,7 @@
   * Discussion about where FIDO, EMVCo, and W3C expect to focus.
   * Discussion about key areas for collaboration
   * Are there use cases where technologies overlap? What is their trajectory towards interoperability? 
-  * How this vision impacts the WPSIG Charter, which expires on 31 March 2027.
+  * How this vision impacts the [WPSIG Charter](https://www.w3.org/groups/ig/securepay/charters/active/), which expires on 31 March 2027.
 
 ### Payments
 
