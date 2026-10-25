@@ -6,7 +6,7 @@
 * [Who has registered (requires a Member account)](https://www.w3.org/register/tpac2026/registrants#meeting-464)
 * See also the [WPWG agenda during TPAC](https://github.com/w3c/webpayments/wiki/Agenda%E2%80%90TPAC2026 ) on 29 October
 
-### Policies
+### Participation policies
 
 * [W3C Code of Conduct](https://www.w3.org/policies/code-of-conduct/)
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/ )
