@@ -80,9 +80,6 @@
 * 14:00-14:15: Verifier ID and its impact across the Credential Management API (Tim Cappalli)
 * 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
 * 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
-* 15:00-15:30: Break / adjournment
-
-### After day two adjournment
-
-* 15:30-16:00: AC meeting (for those invited) or breakout sessions.
-* 16:45-18:30: All community meeting
+* 15:00-15:30: Break / Next at TPAC
+  * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) or AC meeting
+  * 16:45-18:30: All community meeting
