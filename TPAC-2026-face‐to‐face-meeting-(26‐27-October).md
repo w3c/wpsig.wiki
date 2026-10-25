@@ -52,7 +52,7 @@
 * 16:15-16:45: EMVCo Agentic Payments Framework (Arman Aygen/EMVCo)
 * Wrap-up notes:
   * Start time earlier tomorrow at 8:30
-  * There will be breakout sessions from 17:00-18:00.
+  * Next up today at TPAC: [breakout sessions from 17:00-18:00](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)
   * The WPSIG Chairs are organizing a dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/) at 7:00pm
 
 ## 27 October
