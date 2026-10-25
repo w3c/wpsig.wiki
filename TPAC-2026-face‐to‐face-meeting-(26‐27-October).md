@@ -49,11 +49,10 @@
 * 15:00-15:30: Break
 * 15:30-16:15: Agentic payment updates from the FIDO technical Working Group (Henna Kapur and Jonathan Grossar)
 * 16:15-16:45: EMVCo Agentic Payments Framework (Arman Aygen/EMVCo)
-
-### After day one adjournment
-
-* There will be breakout sessions from 17:00-18:00.
-* The WPSIG Chairs are organizing a dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/) at 7:00pm
+* Wrap-up notes:
+  * Start time earlier tomorrow at 8:30
+  * There will be breakout sessions from 17:00-18:00.
+  * The WPSIG Chairs are organizing a dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/) at 7:00pm
 
 ## 27 October
 
