@@ -81,5 +81,5 @@
 * 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
 * 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
 * 15:00-15:30: Break / Next at TPAC
-  * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) or AC meeting
+  * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) in parallel with the AC meeting
   * 16:45-18:30: All community meeting
