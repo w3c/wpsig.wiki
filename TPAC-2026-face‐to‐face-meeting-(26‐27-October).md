@@ -53,7 +53,7 @@
 * Wrap-up notes:
   * Start time earlier tomorrow at 8:30
   * Next up today at TPAC: [breakout sessions from 17:00-18:00](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261026)
-  * The WPSIG Chairs are organizing a dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/) at 7:00pm
+* 19:00: Dinner at [Doheny and Nesbitt](https://www.dohenyandnesbitts.ie/)
 
 ## 27 October
 
