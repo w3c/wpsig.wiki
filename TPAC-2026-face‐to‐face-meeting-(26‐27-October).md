@@ -20,8 +20,6 @@
 
 ## 26 October
 
-[Day one calendar entry](https://www.w3.org/events/meetings/7fb96010-fd15-46e2-8300-1b3f90e04828/)
-
 ### Welcome
 
 * 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner
