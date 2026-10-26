@@ -63,12 +63,12 @@
 
 * 08:30-08:45: Arrive, get settled
 * 08:45-09:30: Embedded checkouts (Daniel Wyckoff and Westin Wrzesinski)
-* 09:30-10:00: Scalable agent observability and assessment in real-time for greater confidence (Jean-Luc di Manno)
+* 09:30-10:00: Scalable agent observability and assessment in real-time for greater confidence (Jean-Luc di Manno) ([slides from Jean-Luc](https://www.w3.org/2026/Talks/TPAC/fido-agentic-trust-tpac2026.pdf))
 * 10:00-10:30: Break
 * 10:30-11:00: WebMCP overview (Yoav Weis)
-* 11:00-11:30: W3C Agentic WG plans; see [draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html ) (Philippe Le Hégaret)
+* 11:00-11:30: W3C Agentic WG plans; see [draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html) (Philippe Le Hégaret)
   * See also the [WebMCP polyfill open source pilot](https://github.com/w3c-oss/webmcp-polyfill)
-* 11:30-12:15: Discussion of challenges that need to be addressed in agentic commerce and opportunities for collaboration. (Led by Jean-Luc di Manno and Daniel Pelegero)
+* 11:30-12:15: Discussion of challenges that need to be addressed in agentic commerce and opportunities for collaboration. (Led by Jean-Luc di Manno and Daniel Pelegero) ([Slides on challenges](https://www.w3.org/2026/Talks/TPAC/fido-agentic-challenges-tpac2026.pdf))
 * 12:15-13:15: Lunch
 
 ### Joint meeting with WebAuthn WG, VCWG, and FedID WG
