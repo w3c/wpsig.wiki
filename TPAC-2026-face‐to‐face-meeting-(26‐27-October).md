@@ -37,7 +37,7 @@
 * 10:00-10:30: Passkeys and payments - uses and lessons learned (Sami Tikkala and Jonathan Grossar)
 * 10:30-11:00: Break.
   * Ian to confirm numbers for dinner with restaurant.
-* 11:00-11:45: Measuring payments on the Web (Chrome Team)
+* 11:00-11:45: Measuring payments on the Web (Chrome Team) ([Chrome telemetry slides](https://www.w3.org/2026/Talks/TPAC/chrome-3ds-telemetry-tpac2026.pdf))
 
 ### Wallets
 
