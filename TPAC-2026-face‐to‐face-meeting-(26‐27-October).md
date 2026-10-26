@@ -80,7 +80,7 @@
   * Interoperability challenges (Manu Sporny) ([Manu slides](https://www.w3.org/2026/Talks/TPAC/manu-interop-dcapi-tpac2026.pdf))
   * Relationship to [DCHP](https://github.com/openid/dchp ) and digital payment credentials (Bjorn Hjelm)
 * 14:00-14:15: Verifier ID and its impact across the Credential Management API (Tim Cappalli)
-* 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
+* 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g., DC API permissions)
 * 14:45-15:00: FIDO Wallet certification (Nishant Kaushik)
 * 15:00-15:30: Break / Next at TPAC
   * [Breakout sessions after the break](https://www.w3.org/calendar/tpac2026/breakout-sessions/grid/#d20261027) in parallel with the AC meeting
