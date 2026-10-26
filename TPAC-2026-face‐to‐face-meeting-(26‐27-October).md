@@ -77,7 +77,7 @@
 * 13:15-14:00: DC API
   * Hot topics (FedID Chairs)
   * EMVCo perspectives on credential standards (Arman Aygen)
-  * Interoperability challenges (Manu Sporny)
+  * Interoperability challenges (Manu Sporny) ([Manu slides](https://www.w3.org/2026/Talks/TPAC/manu-interop-dcapi-tpac2026.pdf))
   * Relationship to [DCHP](https://github.com/openid/dchp ) and digital payment credentials (Bjorn Hjelm)
 * 14:00-14:15: Verifier ID and its impact across the Credential Management API (Tim Cappalli)
 * 14:15-14:45: EMV 3DS version 2.4 and impact on sandboxing (e.g, DC API permissions)
