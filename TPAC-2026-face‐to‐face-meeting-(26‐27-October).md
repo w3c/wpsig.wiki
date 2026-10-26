@@ -20,6 +20,8 @@
 
 ## 26 October
 
+[Join IRC](https://webirc.w3.org/) in the channel #wpsig.
+
 ### Welcome
 
 * 09:00-09:10: Welcome, participation policies, meeting goals, show of hands for dinner
