@@ -13,7 +13,7 @@
 * [Antitrust and competition policy](https://www.w3.org/policies/antitrust-2024/ )
 * Recall that the WPSIG meeting is a **public meeting** as part of TPAC
 
-## Goals
+## Meeting Goals
 
 * Share organizational updates on a variety of initiatives.
 * Develop a shared understanding of the trajectory of technologies for identity and payments use cases, and the interoperability and regulatory challenges that may lead to different solutions for different use cases.
