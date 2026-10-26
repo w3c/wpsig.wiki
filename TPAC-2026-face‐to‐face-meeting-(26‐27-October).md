@@ -41,8 +41,7 @@
 
 ### Wallets
 
-* 11:45-12:15: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
-* 12:15-12:30: Open discussion
+* 11:45-12:30: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
 * 12:30-13:45: Lunch
 * 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli)
 
