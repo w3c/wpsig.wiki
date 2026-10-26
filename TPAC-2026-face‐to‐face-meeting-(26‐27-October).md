@@ -47,7 +47,7 @@
 
 ### Agentic
 
-* 14:15-15:00: Learnings from the W3C/GS1 AI/Ecommerce Workshop (Sameer Tare, Philippe Le Hégaret ([slides](https://docs.google.com/presentation/d/15OqpEhIinW0QycyNDB4STQ2DcbcjMtoElfMl5E0EcDo/edit?slide=id.p1#slide=id.p1)))
+* 14:15-15:00: Learnings from the W3C/GS1 AI/Ecommerce Workshop (Sameer Tare, Philippe Le Hégaret ([slides](https://www.w3.org/2026/Talks/TPAC/plh-ecommerce-tpac2026.pdf)))
 * 15:00-15:45: Break
 * 15:45-16:15: Agentic payment updates from the FIDO technical Working Group (Jonathan Grossar and Lee Campbell) ([Lee slides](https://www.w3.org/2026/Talks/TPAC/fido-agentic-payments-tpac2026.pdf))
 * 16:15-16:45: EMVCo Agentic Payments Framework (Arman Aygen/EMVCo)
