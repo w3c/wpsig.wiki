@@ -43,7 +43,7 @@
 
 * 11:45-12:30: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
 * 12:30-13:45: Lunch
-* 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli)
+* 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli) ([Tim Cappalli slides](https://www.w3.org/2026/Talks/TPAC/cappalli-webcm-tpac2026.pdf))
 
 ### Agentic
 
