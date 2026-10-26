@@ -37,12 +37,12 @@
 * 10:00-10:30: Passkeys and payments - uses and lessons learned (Sami Tikkala and Jonathan Grossar)
 * 10:30-11:00: Break.
   * Ian to confirm numbers for dinner with restaurant.
-* 11:00-11:30: Measuring payments on the Web (Chrome Team)
+* 11:00-11:45: Measuring payments on the Web (Chrome Team)
 
 ### Wallets
 
-* 11:30-12:00: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
-* 12:00-12:30: Open discussion
+* 11:45-12:15: Digital payments credential collaboration update from EMVCo (Arman) and FIDO (Nishant managing)
+* 12:15-12:30: Open discussion
 * 12:30-13:45: Lunch
 * 13:45-14:15: Web-based wallets (John Bradley and possibly Tim Cappalli)
 
