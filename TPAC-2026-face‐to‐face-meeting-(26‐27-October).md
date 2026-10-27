@@ -69,7 +69,7 @@
 * 10:30-11:00: WebMCP overview (Yoav Weis)
 * 11:00-11:30: W3C Agentic WG plans; see [draft charter](https://w3c.github.io/charter-drafts/2026/agenticweb-wg.html) (Philippe Le Hégaret)
   * See also the [WebMCP polyfill open source pilot](https://github.com/w3c-oss/webmcp-polyfill)
-* 11:30-12:15: Discussion of challenges that need to be addressed in agentic commerce and opportunities for collaboration. (Led by Jean-Luc di Manno and Daniel Pelegero) ([Slides on challenges](https://www.w3.org/2026/Talks/TPAC/fido-agentic-challenges-tpac2026.pdf))
+* 11:30-12:15: Discussion of challenges that need to be addressed in agentic commerce and opportunities for collaboration. (Led by Jean-Luc di Manno and Daniel Pelegero) ([Dan slides](https://www.w3.org/2026/Talks/TPAC/pelegero-agentic-tpac2026.pdf), [Jean-Luc slides on challenges](https://www.w3.org/2026/Talks/TPAC/fido-agentic-challenges-tpac2026.pdf))
 * 12:15-13:15: Lunch
 
 ### Joint meeting with WebAuthn WG, VCWG, and FedID WG
