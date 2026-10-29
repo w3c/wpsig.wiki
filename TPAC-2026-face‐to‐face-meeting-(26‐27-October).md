@@ -1,8 +1,14 @@
+## Minutes
+
+These are drafts
+
+* [26 October](https://www.w3.org/2026/10/26-wpsig-minutes.html)
+* [27 October](https://www.w3.org/2026/10/27-wpsig-minutes.html)
+
 ## Participation
 
 ### Registration
 
-* [Register for TPAC 2026](https://www.w3.org/register/tpac2026)
 * [Who has registered (requires a Member account)](https://www.w3.org/register/tpac2026/registrants#meeting-464)
 * Calendar entries: [26 Oct](https://www.w3.org/events/meetings/7fb96010-fd15-46e2-8300-1b3f90e04828/), [27 Oct](https://www.w3.org/events/meetings/7c2dc0be-c356-4b45-8f52-2a5ab78f1fdf/), [27 Oct joint meeting](https://github.com/w3c/tpac2026-meetings/issues/11)
 * See also the [WPWG agenda during TPAC](https://github.com/w3c/webpayments/wiki/Agenda%E2%80%90TPAC2026 ) on 29 October
